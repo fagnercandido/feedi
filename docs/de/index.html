@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B0B0D">
+<title>Feedi — Ein RSS-Reader, der wirklich dir gehört.</title>
+<meta name="description" content="Lokal-zuerst RSS- und Reddit-Reader für iPhone. Synchronisiert über deine iCloud, fasst mit deinem eigenen Ollama zusammen, exportiert nach Obsidian. Keine Konten, kein Tracking, keine Cloud.">
+<meta property="og:title" content="Feedi — Ein RSS-Reader, der wirklich dir gehört.">
+<meta property="og:description" content="RSS und Reddit lokal-zuerst auf dem iPhone. Deine iCloud, deine KI, dein Obsidian. Keine Konten. Kein Tracking.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../screenshots/mockup-theme-guia.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="../index.html" class="brand">
+      <span class="brand-dot"></span>Feedi
+    </a>
+    <label class="lang-select" aria-label="Language">
+      <select onchange="window.location.href = this.value === 'en' ? '../index.html' : '../' + this.value + '/index.html';">
+        <option value="en">English</option>
+        <option value="pt">Português</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+        <option value="de" selected>Deutsch</option>
+        <option value="ja">日本語</option>
+        <option value="ru">Русский</option>
+        <option value="ar">العربية</option>
+        <option value="hi">हिन्दी</option>
+        <option value="zh-Hans">简体中文</option>
+      </select>
+    </label>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <span class="badge"><span class="badge-dot"></span>iOS · LOCAL-FIRST · OHNE KONTO</span>
+    <h1 class="reveal">Ein RSS-Reader,<br>der wirklich dir gehört.</h1>
+    <p class="tagline reveal">Feedi behält jeden Feed, jeden Lesestatus und jede Markierung auf deinem iPhone — und synchronisiert sie über <em>deine</em> iCloud, niemals unsere. Reddit dazu, Zusammenfassungen über dein eigenes Ollama, Export nach Obsidian. Mehr nicht.</p>
+    <div class="ctas reveal">
+      <a href="#download" class="btn btn-primary">Demnächst im App Store</a>
+      <a href="#features" class="btn btn-secondary">So funktioniert's ↓</a>
+    </div>
+    <div class="trust-row reveal">
+      <span>· Kein Backend</span>
+      <span>· Keine Telemetrie</span>
+      <span>· Funktioniert offline</span>
+      <span>· Transparent in allem</span>
+    </div>
+  </div>
+</section>
+
+<section class="devices">
+  <div class="devices-track">
+    <div class="phone"><div class="phone-frame"><img src="../screenshots/mockup-theme-guia.png" alt="" loading="lazy"></div><div class="label">Guia</div></div><div class="phone"><div class="phone-frame"><img src="../screenshots/mockup-theme-milliways.png" alt="" loading="lazy"></div><div class="label">Milliways</div></div><div class="phone"><div class="phone-frame"><img src="../screenshots/mockup-theme-krikkit.png" alt="" loading="lazy"></div><div class="label">Krikkit</div></div><div class="phone"><div class="phone-frame"><img src="../screenshots/mockup-theme-fenchurch.png" alt="" loading="lazy"></div><div class="label">Fenchurch</div></div><div class="phone"><div class="phone-frame"><img src="../screenshots/mockup-theme-mostly-harmless.png" alt="" loading="lazy"></div><div class="label">Mostly Harmless</div></div>
+  </div>
+</section>
+
+<section id="who">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">Für wen</span>
+      <h2>Wenn du die sozialen Feeds satt hast, fühlst du dich hier zu Hause.</h2>
+      <p class="section-lede">Feedi ist für die, die noch glauben, dass ein Feed eine ruhige Liste von Links sein sollte, chronologisch sortiert, direkt von der Quelle.</p>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">Was drin steckt</span>
+      <h2>Sechs Teile, eine Philosophie: deine Daten bleiben deine.</h2>
+    </div>
+    <div class="bento reveal">
+      <div class="b-span-3 b-wide-mobile accent-card">
+        <div>
+          <span class="ico">01</span>
+          <h3>RSS und Reddit, ein Posteingang</h3>
+          <p>Abonniere jeden RSS-Feed oder Subreddit und lies alles in einer einzigen Timeline. Stichwort-Filter, Reddit-Flairs, Sortierung nach new / hot / top — alles inline, alles auf dem Gerät.</p>
+        </div>
+      </div>
+      <div class="b-span-3 b-wide-mobile">
+        <div>
+          <span class="ico">02</span>
+          <h3>KI, die auf deiner Maschine läuft</h3>
+          <p>Artikel-Zusammenfassungen und tägliche Digests werden von deinem eigenen Ollama erzeugt, auf deinem Mac oder einem beliebigen Rechner in deinem Netzwerk. Keine API-Keys. Keine Abos. Nichts verlässt dein WLAN.</p>
+        </div>
+      </div>
+      <div class="b-span-2">
+        <div>
+          <span class="ico">03</span>
+          <h3>Alles offline lesen</h3>
+          <p>Artikel werden im Moment des Eintreffens zwischengespeichert. Öffne jeden gespeicherten Beitrag in der U-Bahn, im Flieger, irgendwo ohne Signal.</p>
+        </div>
+      </div>
+      <div class="b-span-2">
+        <div>
+          <span class="ico">04</span>
+          <h3>iCloud-Sync als JSON</h3>
+          <p>Feeds, Lesestatus und Markierungen liegen in deinem iCloud Drive als lesbares JSON. Jedes iPhone, iPad und jeder Mac auf deiner Apple ID redet einfach miteinander.</p>
+        </div>
+      </div>
+      <div class="b-span-2">
+        <div>
+          <span class="ico">05</span>
+          <h3>Markierungen → Obsidian</h3>
+          <p>Lange drücken zum Markieren, Notieren und als Markdown direkt in deinen Obsidian-Vault exportieren — lokal oder via Local-REST-API-Plugin.</p>
+        </div>
+      </div>
+      <div class="b-span-6 b-wide-mobile">
+        <div>
+          <span class="ico">06</span>
+          <h3>Fünf Themes, die deine Augen respektieren</h3>
+          <p>Carvao, Indigo, Areia, Esmeralda, Rubi — fünf handabgestimmte Farbschemata für Light und echtes OLED-Schwarz, benannt nach einer gewissen Trilogie in fünf Bänden.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="ai-block reveal">
+      <div>
+        <span class="eyebrow">KI ohne Kompromisse</span>
+        <h2>Zusammenfassungen, die nie dein Netzwerk verlassen.</h2>
+        <p class="section-lede" style="margin: 18px 0; text-align: left;">Feedi überträgt jede KI-Funktion an dein eigenes Ollama. Einmal auf einem Mac installieren, Modell wählen, und ab da bleibt jede Zusammenfassung auf einer Maschine, die du kontrollierst.</p>
+        <p class="section-lede" style="margin: 0; text-align: left;">Keine API-Keys, die verloren gehen können. Keine Rechnungen. Kein Vendor-Lock-in. Wenn morgen OpenAI und Anthropic verschwinden, läuft Feedi unverändert weiter.</p>
+      </div>
+      <div><pre><span class="comment"># 1. Ollama auf dem Mac installieren</span>
+<span class="cmd">$ brew install ollama</span>
+<span class="cmd">$ ollama pull llama3.2</span>
+
+<span class="comment"># 2. Feedi → Einstellungen → KI</span>
+<span class="comment">#    Auf "Lokales Ollama nutzen" tippen</span>
+✓ Fertig. Zusammenfassungen sind jetzt lokal.</pre></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">Themes</span>
+      <h2>Handabgestimmt für die Art, wie du nachts liest.</h2>
+      <p class="section-lede">Vom Terminal-Grün zum düsteren Graphit. Jedes Theme hat passende helle und dunkle Paletten, mit echtem Schwarz für OLED.</p>
+    </div>
+    <div class="themes-gallery reveal">
+          <article class="theme-card">
+            <div class="shot"><img src="../screenshots/mockup-theme-guia.png" alt="Guia" loading="lazy"></div>
+            <div class="meta">
+              <span class="book">Theme · Guia</span>
+              <h4>Guia</h4>
+              <p>Don't Panic — Terminal-Grün und Gelb.</p>
+              <div class="swatches"><span class="swatch" style="background:#14361F"></span><span class="swatch" style="background:#B58A0F"></span><span class="swatch" style="background:#E7E3B9"></span><span class="swatch" style="background:#6F7A62"></span></div>
+            </div>
+          </article>
+          <article class="theme-card">
+            <div class="shot"><img src="../screenshots/mockup-theme-milliways.png" alt="Milliways" loading="lazy"></div>
+            <div class="meta">
+              <span class="book">Theme · Milliways</span>
+              <h4>Milliways</h4>
+              <p>Das Restaurant am Ende der Zeit.</p>
+              <div class="swatches"><span class="swatch" style="background:#2E1B5B"></span><span class="swatch" style="background:#B8860B"></span><span class="swatch" style="background:#DED1F1"></span><span class="swatch" style="background:#7E6EA8"></span></div>
+            </div>
+          </article>
+          <article class="theme-card">
+            <div class="shot"><img src="../screenshots/mockup-theme-krikkit.png" alt="Krikkit" loading="lazy"></div>
+            <div class="meta">
+              <span class="book">Theme · Krikkit</span>
+              <h4>Krikkit</h4>
+              <p>Weiße Roboter, rote Wut.</p>
+              <div class="swatches"><span class="swatch" style="background:#1A1A1A"></span><span class="swatch" style="background:#B11226"></span><span class="swatch" style="background:#F5E1E3"></span><span class="swatch" style="background:#8E8E8E"></span></div>
+            </div>
+          </article>
+          <article class="theme-card">
+            <div class="shot"><img src="../screenshots/mockup-theme-fenchurch.png" alt="Fenchurch" loading="lazy"></div>
+            <div class="meta">
+              <span class="book">Theme · Fenchurch</span>
+              <h4>Fenchurch</h4>
+              <p>Ozean, Regen und Delfine.</p>
+              <div class="swatches"><span class="swatch" style="background:#123246"></span><span class="swatch" style="background:#167C80"></span><span class="swatch" style="background:#CFE5EE"></span><span class="swatch" style="background:#5E7A8A"></span></div>
+            </div>
+          </article>
+          <article class="theme-card">
+            <div class="shot"><img src="../screenshots/mockup-theme-mostly-harmless.png" alt="Mostly Harmless" loading="lazy"></div>
+            <div class="meta">
+              <span class="book">Theme · Mostly Harmless</span>
+              <h4>Mostly Harmless</h4>
+              <p>Graphit, Bernstein und Stille.</p>
+              <div class="swatches"><span class="swatch" style="background:#1F1C17"></span><span class="swatch" style="background:#A45C1A"></span><span class="swatch" style="background:#D9D2C3"></span><span class="swatch" style="background:#6E685E"></span></div>
+            </div>
+          </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="privacy-card reveal">
+      <span class="eyebrow">Datenschutz</span>
+      <h2 style="margin: 10px auto 0;">Was wir über dich sammeln:</h2>
+      <div style="font-family: 'New York', Georgia, serif; font-size: clamp(60px, 10vw, 120px); font-weight: 700; letter-spacing: -0.04em; margin: 10px 0 4px; color: var(--accent);">Nichts.</div>
+      <p class="section-lede" style="margin-top: 10px;">Keine Telemetrie. Keine Analytics-SDKs. Keine Konten. Exportiere alles als JSON oder OPML, wann immer du willst, und geh deinen Weg.</p>
+      <div class="privacy-stats">
+        <div class="privacy-stat"><div class="num">0</div><div class="lbl">Tracker</div></div>
+        <div class="privacy-stat"><div class="num">0</div><div class="lbl">Konten nötig</div></div>
+        <div class="privacy-stat"><div class="num">100%</div><div class="lbl">Daten auf deinem Gerät</div></div>
+        <div class="privacy-stat"><div class="num">10</div><div class="lbl">Sprachen</div></div>
+      </div>
+      <p style="margin-top: 32px; font-size: 14px;"><a href="../privacy.html" style="color: var(--accent); border-bottom: 1px solid currentColor;">Vollständige Datenschutzerklärung lesen →</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="download" class="download">
+  <div class="container">
+    <h2 class="reveal">Don't panic. Einfach lesen.</h2>
+    <p class="sub reveal">Feedi ist auf dem Weg in den App Store. Bis dahin, folge dem Repo auf GitHub.</p>
+    <a href="https://github.com/fagnercandido" class="appstore-badge reveal"><span class="icon">★</span>Stern auf GitHub</a>
+    <p class="sub reveal" style="font-size: 14px; margin-top: 28px; opacity: 0.7;">Reviewer und Beta-Tester — meldet euch über den Issues-Tab.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="links">
+    <a href="../privacy.html">Datenschutz</a>
+    <a href="https://github.com/fagnercandido">GitHub</a>
+    <a href="https://www.linkedin.com/in/fagner-souza-candido/">LinkedIn</a>
+  </div>
+  <div>Gebaut von Fagner Candido · Alle Rechte vorbehalten.</div>
+  <div class="tag">SO LONG, AND THANKS FOR ALL THE FISH</div>
+</footer>
+
+<script>
+  const io = new IntersectionObserver(entries => {
+    for (const e of entries) {
+      if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+    }
+  }, { threshold: 0.12, rootMargin: '0px 0px -50px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>

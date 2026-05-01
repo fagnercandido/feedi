@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B0B0D">
+<title>Feedi — موجزاتك بوجه المجرة.</title>
+<meta name="description" content="قارئ RSS محلي أولًا للآيفون بخمسة سمات من الثلاثية الخماسية. بدون حسابات. بدون تعقب. بدون تنازلات.">
+<meta property="og:title" content="Feedi — موجزاتك بوجه المجرة.">
+<meta property="og:description" content="قارئ RSS محلي أولًا للآيفون بخمسة سمات من الثلاثية الخماسية. بدون حسابات. بدون تعقب. بدون تنازلات.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../screenshots/mockup-theme-guia.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="../index.html" class="brand">
+      <span class="brand-dot"></span>Feedi
+    </a>
+    <label class="lang-select" aria-label="Language">
+      <select onchange="window.location.href = this.value === 'en' ? '../index.html' : '../' + this.value + '/index.html';">
+        <option value="en">English</option>
+            <option value="pt">Português</option>
+            <option value="es">Español</option>
+            <option value="fr">Français</option>
+            <option value="de">Deutsch</option>
+            <option value="ja">日本語</option>
+            <option value="ru">Русский</option>
+            <option value="ar" selected>العربية</option>
+            <option value="hi">हिन्दी</option>
+            <option value="zh-Hans">简体中文</option>
+      </select>
+    </label>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <span class="badge"><span class="badge-dot"></span>DON'T PANIC</span>
+    <h1 class="reveal">موجزاتك بوجه المجرة.</h1>
+    <p class="tagline reveal">قارئ RSS محلي أولًا للآيفون بخمسة سمات من الثلاثية الخماسية. بدون حسابات. بدون تعقب. بدون تنازلات.</p>
+    <div class="ctas reveal">
+      <a href="#download" class="btn btn-primary">التنزيل من App Store</a>
+      <a href="#features" class="btn btn-secondary">اقرأ القصة ↓</a>
+    </div>
+  </div>
+</section>
+
+<section class="devices">
+  <div class="devices-track">
+    <div class="phone"><div class="phone-frame"><img src="../screenshots/mockup-theme-guia.png" alt="" loading="lazy"></div><div class="label">الدليل</div></div><div class="phone"><div class="phone-frame"><img src="../screenshots/mockup-theme-milliways.png" alt="" loading="lazy"></div><div class="label">ميليوايز</div></div><div class="phone"><div class="phone-frame"><img src="../screenshots/mockup-theme-krikkit.png" alt="" loading="lazy"></div><div class="label">كريكت</div></div><div class="phone"><div class="phone-frame"><img src="../screenshots/mockup-theme-fenchurch.png" alt="" loading="lazy"></div><div class="label">فنتشرش</div></div><div class="phone"><div class="phone-frame"><img src="../screenshots/mockup-theme-mostly-harmless.png" alt="" loading="lazy"></div><div class="label">Mostly Harmless</div></div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">لماذا Feedi</span>
+      <h2>كل شيء يعمل دون اتصال أولًا. iCloud اختياري. JSON ملك لك.</h2>
+      <p class="section-lede">ست قطع مركّزة، مخيطة حول فكرة واحدة: بياناتك تخصك.</p>
+    </div>
+    <div class="bento reveal">
+      <div class="b-span-3 b-wide-mobile accent-card">
+        <div>
+          <span class="ico">01</span>
+          <h3>RSS + Reddit في صندوق واحد</h3>
+          <p>اشترك في أي موجز RSS أو ساب ريديت ضمن خط زمني واحد. فلاتر الكلمات المفتاحية وأوسمة Reddit وفرز new/hot/top — كلها inline.</p>
+        </div>
+      </div>
+      <div class="b-span-3 b-wide-mobile">
+        <div>
+          <span class="ico">02</span>
+          <h3>ذكاء اصطناعي محلي مع Ollama</h3>
+          <p>الملخصات والتقارير تعمل على Ollama الخاص بك على Mac أو أي جهاز في شبكتك. بدون مفاتيح، بدون سحابة، بدون تسريب.</p>
+        </div>
+      </div>
+      <div class="b-span-2">
+        <div>
+          <span class="ico">03</span>
+          <h3>ذاكرة مؤقتة دون اتصال أولًا</h3>
+          <p>المقالات تُخزّن على الجهاز. اقرأ في المترو أو في الغابة أو في المطعم في نهاية الكون.</p>
+        </div>
+      </div>
+      <div class="b-span-2">
+        <div>
+          <span class="ico">04</span>
+          <h3>مزامنة iCloud بـ JSON</h3>
+          <p>الموجزات وحالات القراءة والتفضيلات تعيش كـ JSON قابل للقراءة في iCloud Drive. كل Mac وiPhone لنفس الحساب يتزامن تلقائيًا.</p>
+        </div>
+      </div>
+      <div class="b-span-2">
+        <div>
+          <span class="ico">05</span>
+          <h3>التمييزات → Obsidian</h3>
+          <p>اضغط مطولًا للتمييز والتعليق والتصدير مباشرة بصيغة Markdown إلى خزنة Obsidian — محليًا أو عبر إضافة REST.</p>
+        </div>
+      </div>
+      <div class="b-span-6 b-wide-mobile">
+        <div>
+          <span class="ico">06</span>
+          <h3>سمات مرشد المسافر</h3>
+          <p>خمس ألواح ألوان، واحدة لكل كتاب من الثلاثية الخماسية — لأن القارئ يستحق أجواء.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="ai-block reveal">
+      <div>
+        <span class="eyebrow">ذكاء اصطناعي بلا تنازلات</span>
+        <h2>ملخصات لا تغادر شبكتك أبدًا.</h2>
+        <p class="section-lede" style="margin: 18px 0; text-align: left;">تفوّض Feedi كل الذكاء الاصطناعي إلى Ollama الخاص بك. ثبّته مرة، اختر نموذجًا، وسيبقى كل ملخص على جهاز تتحكم به أنت.</p>
+        <p class="section-lede" style="margin: 0; text-align: left;">بدون مفاتيح API. بدون اشتراكات. بدون حجز مزود. إذا اختفت Anthropic أو OpenAI غدًا، يبقى Feedi يعمل.</p>
+      </div>
+      <div><pre><span class="comment"># Install Ollama once</span>
+<span class="cmd">$ brew install ollama</span>
+<span class="cmd">$ ollama pull llama3.2</span>
+
+<span class="comment"># Feedi connects automatically</span>
+<span class="comment"># to http://localhost:11434</span>
+✓ Ready.</pre></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">السمات</span>
+      <h2>سمة لكل كتاب من الثلاثية الخماسية.</h2>
+      <p class="section-lede">من الأخضر الطرفي للدليل إلى العنبر القاتم لـ Mostly Harmless. كل سمة مضبوطة يدويًا للوضع الفاتح والداكن.</p>
+    </div>
+    <div class="themes-gallery reveal">
+          <article class="theme-card">
+            <div class="shot"><img src="../screenshots/mockup-theme-guia.png" alt="الدليل" loading="lazy"></div>
+            <div class="meta">
+              <span class="book">الكتاب 1 · 1979</span>
+              <h4>الدليل</h4>
+              <p>Don't Panic — أخضر محطة وأصفر.</p>
+              <div class="swatches"><span class="swatch" style="background:#14361F"></span><span class="swatch" style="background:#B58A0F"></span><span class="swatch" style="background:#E7E3B9"></span><span class="swatch" style="background:#6F7A62"></span></div>
+            </div>
+          </article>
+          <article class="theme-card">
+            <div class="shot"><img src="../screenshots/mockup-theme-milliways.png" alt="ميليوايز" loading="lazy"></div>
+            <div class="meta">
+              <span class="book">الكتاب 2 · 1980</span>
+              <h4>ميليوايز</h4>
+              <p>المطعم في نهاية الزمن.</p>
+              <div class="swatches"><span class="swatch" style="background:#2E1B5B"></span><span class="swatch" style="background:#B8860B"></span><span class="swatch" style="background:#DED1F1"></span><span class="swatch" style="background:#7E6EA8"></span></div>
+            </div>
+          </article>
+          <article class="theme-card">
+            <div class="shot"><img src="../screenshots/mockup-theme-krikkit.png" alt="كريكت" loading="lazy"></div>
+            <div class="meta">
+              <span class="book">الكتاب 3 · 1982</span>
+              <h4>كريكت</h4>
+              <p>روبوتات بيضاء، غضب أحمر.</p>
+              <div class="swatches"><span class="swatch" style="background:#1A1A1A"></span><span class="swatch" style="background:#B11226"></span><span class="swatch" style="background:#F5E1E3"></span><span class="swatch" style="background:#8E8E8E"></span></div>
+            </div>
+          </article>
+          <article class="theme-card">
+            <div class="shot"><img src="../screenshots/mockup-theme-fenchurch.png" alt="فنتشرش" loading="lazy"></div>
+            <div class="meta">
+              <span class="book">الكتاب 4 · 1984</span>
+              <h4>فنتشرش</h4>
+              <p>المحيط والمطر والدلافين.</p>
+              <div class="swatches"><span class="swatch" style="background:#123246"></span><span class="swatch" style="background:#167C80"></span><span class="swatch" style="background:#CFE5EE"></span><span class="swatch" style="background:#5E7A8A"></span></div>
+            </div>
+          </article>
+          <article class="theme-card">
+            <div class="shot"><img src="../screenshots/mockup-theme-mostly-harmless.png" alt="Mostly Harmless" loading="lazy"></div>
+            <div class="meta">
+              <span class="book">الكتاب 5 · 1992</span>
+              <h4>Mostly Harmless</h4>
+              <p>جرافيت وعنبر وصمت.</p>
+              <div class="swatches"><span class="swatch" style="background:#1F1C17"></span><span class="swatch" style="background:#A45C1A"></span><span class="swatch" style="background:#D9D2C3"></span><span class="swatch" style="background:#6E685E"></span></div>
+            </div>
+          </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="privacy-card reveal">
+      <span class="eyebrow">الخصوصية</span>
+      <h2 style="margin: 10px auto 0;">ما نجمعه عنك:</h2>
+      <div style="font-family: 'New York', Georgia, serif; font-size: clamp(60px, 10vw, 120px); font-weight: 700; letter-spacing: -0.04em; margin: 10px 0 4px; color: var(--accent);">لا شيء.</div>
+      <p class="section-lede" style="margin-top: 10px;">صفر قياس عن بُعد. صفر SDK تحليلات. صفر حسابات. صدّر كل شيء إلى JSON أو OPML متى شئت.</p>
+      <div class="privacy-stats">
+        <div class="privacy-stat"><div class="num">0</div><div class="lbl">متعقبون</div></div>
+        <div class="privacy-stat"><div class="num">0</div><div class="lbl">حسابات مطلوبة</div></div>
+        <div class="privacy-stat"><div class="num">100%</div><div class="lbl">بيانات محلية</div></div>
+        <div class="privacy-stat"><div class="num">10</div><div class="lbl">لغات</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="download" class="download">
+  <div class="container">
+    <h2 class="reveal">Don't Panic. فقط اقرأ.</h2>
+    <p class="sub reveal">Feedi قادم إلى App Store قريبًا. بينما تنتظر، ضع نجمة للمستودع.</p>
+    <a href="#" class="appstore-badge reveal"><span class="icon"></span>التنزيل من App Store</a>
+  </div>
+</section>
+
+<footer>
+  <div class="links">
+    <a href="../privacy.html">الخصوصية</a>
+    <a href="https://github.com/fagnercandido">GitHub</a>
+    <a href="https://www.linkedin.com/in/fagner-souza-candido/">LinkedIn</a>
+  </div>
+  <div>صنعه Fagner Candido · جميع الحقوق محفوظة.</div>
+  <div class="tag">SO LONG, AND THANKS FOR ALL THE FISH</div>
+</footer>
+
+<script>
+  // Scroll reveal via IntersectionObserver
+  const io = new IntersectionObserver(entries => {
+    for (const e of entries) {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        io.unobserve(e.target);
+      }
+    }
+  }, { threshold: 0.12, rootMargin: '0px 0px -50px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>

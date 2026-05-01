@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B0B0D">
+<title>Feedi — आपकी फ़ीड, आकाशगंगा के चेहरे के साथ।</title>
+<meta name="description" content="iPhone के लिए local-first RSS रीडर, पाँच-भागीय त्रयी से पाँच थीम। कोई खाता नहीं। कोई ट्रैकिंग नहीं। कोई समझौता नहीं।">
+<meta property="og:title" content="Feedi — आपकी फ़ीड, आकाशगंगा के चेहरे के साथ।">
+<meta property="og:description" content="iPhone के लिए local-first RSS रीडर, पाँच-भागीय त्रयी से पाँच थीम। कोई खाता नहीं। कोई ट्रैकिंग नहीं। कोई समझौता नहीं।">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../screenshots/mockup-theme-guia.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="../index.html" class="brand">
+      <span class="brand-dot"></span>Feedi
+    </a>
+    <label class="lang-select" aria-label="Language">
+      <select onchange="window.location.href = this.value === 'en' ? '../index.html' : '../' + this.value + '/index.html';">
+        <option value="en">English</option>
+            <option value="pt">Português</option>
+            <option value="es">Español</option>
+            <option value="fr">Français</option>
+            <option value="de">Deutsch</option>
+            <option value="ja">日本語</option>
+            <option value="ru">Русский</option>
+            <option value="ar">العربية</option>
+            <option value="hi" selected>हिन्दी</option>
+            <option value="zh-Hans">简体中文</option>
+      </select>
+    </label>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <span class="badge"><span class="badge-dot"></span>DON'T PANIC</span>
+    <h1 class="reveal">आपकी फ़ीड, आकाशगंगा के चेहरे के साथ।</h1>
+    <p class="tagline reveal">iPhone के लिए local-first RSS रीडर, पाँच-भागीय त्रयी से पाँच थीम। कोई खाता नहीं। कोई ट्रैकिंग नहीं। कोई समझौता नहीं।</p>
+    <div class="ctas reveal">
+      <a href="#download" class="btn btn-primary">App Store पर पाएँ</a>
+      <a href="#features" class="btn btn-secondary">कहानी पढ़ें ↓</a>
+    </div>
+  </div>
+</section>
+
+<section class="devices">
+  <div class="devices-track">
+    <div class="phone"><div class="phone-frame"><img src="../screenshots/mockup-theme-guia.png" alt="" loading="lazy"></div><div class="label">गाइड</div></div><div class="phone"><div class="phone-frame"><img src="../screenshots/mockup-theme-milliways.png" alt="" loading="lazy"></div><div class="label">मिलिवेज़</div></div><div class="phone"><div class="phone-frame"><img src="../screenshots/mockup-theme-krikkit.png" alt="" loading="lazy"></div><div class="label">क्रिकित</div></div><div class="phone"><div class="phone-frame"><img src="../screenshots/mockup-theme-fenchurch.png" alt="" loading="lazy"></div><div class="label">फ़ेंचर्च</div></div><div class="phone"><div class="phone-frame"><img src="../screenshots/mockup-theme-mostly-harmless.png" alt="" loading="lazy"></div><div class="label">Mostly Harmless</div></div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">क्यों Feedi</span>
+      <h2>हर चीज़ पहले ऑफ़लाइन काम करती है। iCloud वैकल्पिक है। JSON आपका है।</h2>
+      <p class="section-lede">छह केंद्रित टुकड़े, एक विचार के चारों ओर बुने गए: आपका डेटा आपका है।</p>
+    </div>
+    <div class="bento reveal">
+      <div class="b-span-3 b-wide-mobile accent-card">
+        <div>
+          <span class="ico">01</span>
+          <h3>RSS + Reddit, एक इनबॉक्स</h3>
+          <p>एक ही टाइमलाइन से किसी भी RSS फ़ीड या सबरेडिट की सदस्यता लें। कीवर्ड फ़िल्टर, Reddit फ़्लेयर, new/hot/top के अनुसार सॉर्ट — सब कुछ inline।</p>
+        </div>
+      </div>
+      <div class="b-span-3 b-wide-mobile">
+        <div>
+          <span class="ico">02</span>
+          <h3>Ollama के साथ लोकल AI</h3>
+          <p>सारांश और डाइजेस्ट आपके Mac या नेटवर्क की किसी भी मशीन पर Ollama पर चलते हैं। कोई कुंजी नहीं, कोई क्लाउड नहीं, कोई रिसाव नहीं।</p>
+        </div>
+      </div>
+      <div class="b-span-2">
+        <div>
+          <span class="ico">03</span>
+          <h3>ऑफ़लाइन-फ़र्स्ट कैश</h3>
+          <p>लेख डिवाइस पर संग्रहीत होते हैं। मेट्रो में, जंगल में या ब्रह्मांड के अंत के रेस्तरां में पढ़ें।</p>
+        </div>
+      </div>
+      <div class="b-span-2">
+        <div>
+          <span class="ico">04</span>
+          <h3>JSON में iCloud सिंक</h3>
+          <p>फ़ीड, पठन स्थिति और प्राथमिकताएँ आपके iCloud Drive में पठनीय JSON के रूप में रहती हैं। एक ही अकाउंट के हर Mac और iPhone में ऑटो-सिंक।</p>
+        </div>
+      </div>
+      <div class="b-span-2">
+        <div>
+          <span class="ico">05</span>
+          <h3>हाइलाइट → Obsidian</h3>
+          <p>हाइलाइट, एनोटेट और Markdown में सीधे अपने Obsidian वॉल्ट में एक्सपोर्ट करने के लिए लंबा दबाएँ — स्थानीय या REST प्लगइन द्वारा।</p>
+        </div>
+      </div>
+      <div class="b-span-6 b-wide-mobile">
+        <div>
+          <span class="ico">06</span>
+          <h3>हिचहाइकर थीम</h3>
+          <p>पाँच क्यूरेटेड रंग योजनाएँ, पाँच-भागीय त्रयी की हर पुस्तक के लिए एक — क्योंकि पाठक को वातावरण चाहिए।</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="ai-block reveal">
+      <div>
+        <span class="eyebrow">समझौते के बिना AI</span>
+        <h2>सारांश जो आपके नेटवर्क को कभी नहीं छोड़ते।</h2>
+        <p class="section-lede" style="margin: 18px 0; text-align: left;">Feedi सभी AI को आपके अपने Ollama को सौंपता है। एक बार इंस्टॉल करें, मॉडल चुनें — हर सारांश आपकी नियंत्रित मशीन पर रहता है।</p>
+        <p class="section-lede" style="margin: 0; text-align: left;">कोई API कुंजियाँ नहीं। कोई सदस्यता नहीं। कोई lock-in नहीं। अगर कल Anthropic या OpenAI गायब हो जाएँ, Feedi फिर भी चलेगा।</p>
+      </div>
+      <div><pre><span class="comment"># Install Ollama once</span>
+<span class="cmd">$ brew install ollama</span>
+<span class="cmd">$ ollama pull llama3.2</span>
+
+<span class="comment"># Feedi connects automatically</span>
+<span class="comment"># to http://localhost:11434</span>
+✓ Ready.</pre></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">थीम</span>
+      <h2>पाँच-भागीय त्रयी की हर पुस्तक के लिए एक थीम।</h2>
+      <p class="section-lede">गाइड के टर्मिनल ग्रीन से Mostly Harmless के धुंधले एंबर तक। हर थीम को हल्के और गहरे मोड के लिए हाथ से ट्यून किया गया है।</p>
+    </div>
+    <div class="themes-gallery reveal">
+          <article class="theme-card">
+            <div class="shot"><img src="../screenshots/mockup-theme-guia.png" alt="गाइड" loading="lazy"></div>
+            <div class="meta">
+              <span class="book">पुस्तक 1 · 1979</span>
+              <h4>गाइड</h4>
+              <p>Don't Panic — टर्मिनल हरा और पीला।</p>
+              <div class="swatches"><span class="swatch" style="background:#14361F"></span><span class="swatch" style="background:#B58A0F"></span><span class="swatch" style="background:#E7E3B9"></span><span class="swatch" style="background:#6F7A62"></span></div>
+            </div>
+          </article>
+          <article class="theme-card">
+            <div class="shot"><img src="../screenshots/mockup-theme-milliways.png" alt="मिलिवेज़" loading="lazy"></div>
+            <div class="meta">
+              <span class="book">पुस्तक 2 · 1980</span>
+              <h4>मिलिवेज़</h4>
+              <p>समय के अंत का रेस्तरां।</p>
+              <div class="swatches"><span class="swatch" style="background:#2E1B5B"></span><span class="swatch" style="background:#B8860B"></span><span class="swatch" style="background:#DED1F1"></span><span class="swatch" style="background:#7E6EA8"></span></div>
+            </div>
+          </article>
+          <article class="theme-card">
+            <div class="shot"><img src="../screenshots/mockup-theme-krikkit.png" alt="क्रिकित" loading="lazy"></div>
+            <div class="meta">
+              <span class="book">पुस्तक 3 · 1982</span>
+              <h4>क्रिकित</h4>
+              <p>सफ़ेद रोबोट, लाल क्रोध।</p>
+              <div class="swatches"><span class="swatch" style="background:#1A1A1A"></span><span class="swatch" style="background:#B11226"></span><span class="swatch" style="background:#F5E1E3"></span><span class="swatch" style="background:#8E8E8E"></span></div>
+            </div>
+          </article>
+          <article class="theme-card">
+            <div class="shot"><img src="../screenshots/mockup-theme-fenchurch.png" alt="फ़ेंचर्च" loading="lazy"></div>
+            <div class="meta">
+              <span class="book">पुस्तक 4 · 1984</span>
+              <h4>फ़ेंचर्च</h4>
+              <p>महासागर, वर्षा और डॉल्फ़िन।</p>
+              <div class="swatches"><span class="swatch" style="background:#123246"></span><span class="swatch" style="background:#167C80"></span><span class="swatch" style="background:#CFE5EE"></span><span class="swatch" style="background:#5E7A8A"></span></div>
+            </div>
+          </article>
+          <article class="theme-card">
+            <div class="shot"><img src="../screenshots/mockup-theme-mostly-harmless.png" alt="Mostly Harmless" loading="lazy"></div>
+            <div class="meta">
+              <span class="book">पुस्तक 5 · 1992</span>
+              <h4>Mostly Harmless</h4>
+              <p>ग्रेफ़ाइट, एंबर और मौन।</p>
+              <div class="swatches"><span class="swatch" style="background:#1F1C17"></span><span class="swatch" style="background:#A45C1A"></span><span class="swatch" style="background:#D9D2C3"></span><span class="swatch" style="background:#6E685E"></span></div>
+            </div>
+          </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="privacy-card reveal">
+      <span class="eyebrow">गोपनीयता</span>
+      <h2 style="margin: 10px auto 0;">हम आपके बारे में क्या संग्रह करते हैं:</h2>
+      <div style="font-family: 'New York', Georgia, serif; font-size: clamp(60px, 10vw, 120px); font-weight: 700; letter-spacing: -0.04em; margin: 10px 0 4px; color: var(--accent);">कुछ भी नहीं।</div>
+      <p class="section-lede" style="margin-top: 10px;">शून्य टेलीमेट्री। शून्य एनालिटिक्स SDK। शून्य खाते। जब चाहें JSON या OPML में सब कुछ निर्यात करें।</p>
+      <div class="privacy-stats">
+        <div class="privacy-stat"><div class="num">0</div><div class="lbl">ट्रैकर</div></div>
+        <div class="privacy-stat"><div class="num">0</div><div class="lbl">आवश्यक खाते</div></div>
+        <div class="privacy-stat"><div class="num">100%</div><div class="lbl">लोकल डेटा</div></div>
+        <div class="privacy-stat"><div class="num">10</div><div class="lbl">भाषाएँ</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="download" class="download">
+  <div class="container">
+    <h2 class="reveal">Don't Panic। बस पढ़ें।</h2>
+    <p class="sub reveal">Feedi जल्द ही App Store पर। इस बीच, रेपो को स्टार दें।</p>
+    <a href="#" class="appstore-badge reveal"><span class="icon"></span>App Store पर पाएँ</a>
+  </div>
+</section>
+
+<footer>
+  <div class="links">
+    <a href="../privacy.html">गोपनीयता</a>
+    <a href="https://github.com/fagnercandido">GitHub</a>
+    <a href="https://www.linkedin.com/in/fagner-souza-candido/">LinkedIn</a>
+  </div>
+  <div>Fagner Candido द्वारा निर्मित · सर्वाधिकार सुरक्षित।</div>
+  <div class="tag">SO LONG, AND THANKS FOR ALL THE FISH</div>
+</footer>
+
+<script>
+  // Scroll reveal via IntersectionObserver
+  const io = new IntersectionObserver(entries => {
+    for (const e of entries) {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        io.unobserve(e.target);
+      }
+    }
+  }, { threshold: 0.12, rootMargin: '0px 0px -50px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>

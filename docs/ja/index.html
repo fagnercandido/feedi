@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B0B0D">
+<title>Feedi — 本当に自分のものになるRSSリーダー。</title>
+<meta name="description" content="iPhone向けのローカルファーストなRSS・Redditリーダー。あなたのiCloudで同期、あなたのOllamaで要約、Obsidianへエクスポート。アカウント不要、トラッキングなし、クラウドロックインなし。">
+<meta property="og:title" content="Feedi — 本当に自分のものになるRSSリーダー。">
+<meta property="og:description" content="iPhoneでローカルファーストなRSSとReddit。あなたのiCloud、あなたのAI、あなたのObsidian。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../screenshots/mockup-theme-guia.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="../index.html" class="brand">
+      <span class="brand-dot"></span>Feedi
+    </a>
+    <label class="lang-select" aria-label="Language">
+      <select onchange="window.location.href = this.value === 'en' ? '../index.html' : '../' + this.value + '/index.html';">
+        <option value="en">English</option>
+        <option value="pt">Português</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+        <option value="de">Deutsch</option>
+        <option value="ja" selected>日本語</option>
+        <option value="ru">Русский</option>
+        <option value="ar">العربية</option>
+        <option value="hi">हिन्दी</option>
+        <option value="zh-Hans">简体中文</option>
+      </select>
+    </label>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <span class="badge"><span class="badge-dot"></span>iOS · ローカルファースト · アカウント不要</span>
+    <h1 class="reveal">本当に自分のものになる<br>RSSリーダー。</h1>
+    <p class="tagline reveal">Feediは、すべてのフィード、既読状態、ハイライトをあなたのiPhoneに保存します。同期は<em>あなたの</em>iCloud経由で、私たちのサーバーは介在しません。Redditを追加、自分のOllamaで要約、Obsidianへエクスポート。それだけです。</p>
+    <div class="ctas reveal">
+      <a href="#download" class="btn btn-primary">App Storeに近日登場</a>
+      <a href="#features" class="btn btn-secondary">仕組みを見る ↓</a>
+    </div>
+    <div class="trust-row reveal">
+      <span>· サーバーなし</span>
+      <span>· テレメトリーなし</span>
+      <span>· オフラインで動く</span>
+      <span>· すべて透明</span>
+    </div>
+  </div>
+</section>
+
+<section class="devices">
+  <div class="devices-track">
+    <div class="phone"><div class="phone-frame"><img src="../screenshots/mockup-theme-guia.png" alt="" loading="lazy"></div><div class="label">Guia</div></div><div class="phone"><div class="phone-frame"><img src="../screenshots/mockup-theme-milliways.png" alt="" loading="lazy"></div><div class="label">Milliways</div></div><div class="phone"><div class="phone-frame"><img src="../screenshots/mockup-theme-krikkit.png" alt="" loading="lazy"></div><div class="label">Krikkit</div></div><div class="phone"><div class="phone-frame"><img src="../screenshots/mockup-theme-fenchurch.png" alt="" loading="lazy"></div><div class="label">Fenchurch</div></div><div class="phone"><div class="phone-frame"><img src="../screenshots/mockup-theme-mostly-harmless.png" alt="" loading="lazy"></div><div class="label">Mostly Harmless</div></div>
+  </div>
+</section>
+
+<section id="who">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">こんな方へ</span>
+      <h2>SNSのフィードに疲れたなら、ここが居場所です。</h2>
+      <p class="section-lede">Feediは、フィードはリンクの静かなリストであるべきだと信じる人のためのものです。時系列順に並び、ソースから直接取得される。それで十分。</p>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">中身</span>
+      <h2>6つのピース、ひとつの哲学:あなたのデータはあなたのもの。</h2>
+    </div>
+    <div class="bento reveal">
+      <div class="b-span-3 b-wide-mobile accent-card">
+        <div>
+          <span class="ico">01</span>
+          <h3>RSSとReddit、ひとつの受信箱</h3>
+          <p>RSSフィードでもサブレディットでも、ひとつのタイムラインで読めます。キーワードフィルター、Redditのフレア、new / hot / topでの並べ替え — すべてインライン、すべて端末上で。</p>
+        </div>
+      </div>
+      <div class="b-span-3 b-wide-mobile">
+        <div>
+          <span class="ico">02</span>
+          <h3>あなたのマシンで動くAI</h3>
+          <p>記事の要約も毎日のダイジェストも、あなた自身のOllamaが生成します。MacでもWi-Fi上のどんなマシンでも。APIキーなし、サブスクなし、Wi-Fiの外には何も出ません。</p>
+        </div>
+      </div>
+      <div class="b-span-2">
+        <div>
+          <span class="ico">03</span>
+          <h3>すべてオフラインで読める</h3>
+          <p>記事は届いた瞬間にキャッシュされます。地下鉄でも、機内でも、電波のないどこででも開けます。</p>
+        </div>
+      </div>
+      <div class="b-span-2">
+        <div>
+          <span class="ico">04</span>
+          <h3>iCloud同期はJSONで</h3>
+          <p>フィード、既読状態、ハイライトは、読めるJSONとしてiCloud Driveに保存されます。同じApple IDのiPhone・iPad・Macが、自然に同期します。</p>
+        </div>
+      </div>
+      <div class="b-span-2">
+        <div>
+          <span class="ico">05</span>
+          <h3>ハイライト → Obsidian</h3>
+          <p>長押しでハイライト、注釈、Markdownとして直接Obsidianのvaultへエクスポート。ローカルでも、Local REST API プラグイン経由でも。</p>
+        </div>
+      </div>
+      <div class="b-span-6 b-wide-mobile">
+        <div>
+          <span class="ico">06</span>
+          <h3>目に優しい5つのテーマ</h3>
+          <p>Carvao、Indigo、Areia、Esmeralda、Rubi — ライトモードとOLED真っ黒のために手作業で調整された5つの配色。名前はある「5部作からなる三部作」から。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="ai-block reveal">
+      <div>
+        <span class="eyebrow">妥協なきAI</span>
+        <h2>あなたのネットワークから出ない要約。</h2>
+        <p class="section-lede" style="margin: 18px 0; text-align: left;">FeediはすべてのAI機能をあなた自身のOllamaに委ねます。Macに一度インストール、モデルを選ぶ、それだけで以降の要約はあなたが管理するマシンの中だけで完結します。</p>
+        <p class="section-lede" style="margin: 0; text-align: left;">なくすAPIキーもなく、払う請求書もなく、ベンダーロックインもありません。明日OpenAIとAnthropicが消えても、Feediはまったく同じように動き続けます。</p>
+      </div>
+      <div><pre><span class="comment"># 1. MacにOllamaをインストール</span>
+<span class="cmd">$ brew install ollama</span>
+<span class="cmd">$ ollama pull llama3.2</span>
+
+<span class="comment"># 2. Feedi → 設定 → AI</span>
+<span class="comment">#    「ローカルOllamaを使う」をタップ</span>
+✓ 完了。要約はローカルで動きます。</pre></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">テーマ</span>
+      <h2>夜の読書のために手で調整。</h2>
+      <p class="section-lede">ターミナルのグリーンから、陰鬱なグラファイトまで。各テーマにライトとダークのパレットがあり、OLEDには真の黒。</p>
+    </div>
+    <div class="themes-gallery reveal">
+          <article class="theme-card">
+            <div class="shot"><img src="../screenshots/mockup-theme-guia.png" alt="Guia" loading="lazy"></div>
+            <div class="meta">
+              <span class="book">テーマ · Guia</span>
+              <h4>Guia</h4>
+              <p>Don't Panic — ターミナル・グリーンとイエロー。</p>
+              <div class="swatches"><span class="swatch" style="background:#14361F"></span><span class="swatch" style="background:#B58A0F"></span><span class="swatch" style="background:#E7E3B9"></span><span class="swatch" style="background:#6F7A62"></span></div>
+            </div>
+          </article>
+          <article class="theme-card">
+            <div class="shot"><img src="../screenshots/mockup-theme-milliways.png" alt="Milliways" loading="lazy"></div>
+            <div class="meta">
+              <span class="book">テーマ · Milliways</span>
+              <h4>Milliways</h4>
+              <p>時の終わりにあるレストラン。</p>
+              <div class="swatches"><span class="swatch" style="background:#2E1B5B"></span><span class="swatch" style="background:#B8860B"></span><span class="swatch" style="background:#DED1F1"></span><span class="swatch" style="background:#7E6EA8"></span></div>
+            </div>
+          </article>
+          <article class="theme-card">
+            <div class="shot"><img src="../screenshots/mockup-theme-krikkit.png" alt="Krikkit" loading="lazy"></div>
+            <div class="meta">
+              <span class="book">テーマ · Krikkit</span>
+              <h4>Krikkit</h4>
+              <p>白いロボット、赤い怒り。</p>
+              <div class="swatches"><span class="swatch" style="background:#1A1A1A"></span><span class="swatch" style="background:#B11226"></span><span class="swatch" style="background:#F5E1E3"></span><span class="swatch" style="background:#8E8E8E"></span></div>
+            </div>
+          </article>
+          <article class="theme-card">
+            <div class="shot"><img src="../screenshots/mockup-theme-fenchurch.png" alt="Fenchurch" loading="lazy"></div>
+            <div class="meta">
+              <span class="book">テーマ · Fenchurch</span>
+              <h4>Fenchurch</h4>
+              <p>海、雨、イルカ。</p>
+              <div class="swatches"><span class="swatch" style="background:#123246"></span><span class="swatch" style="background:#167C80"></span><span class="swatch" style="background:#CFE5EE"></span><span class="swatch" style="background:#5E7A8A"></span></div>
+            </div>
+          </article>
+          <article class="theme-card">
+            <div class="shot"><img src="../screenshots/mockup-theme-mostly-harmless.png" alt="Mostly Harmless" loading="lazy"></div>
+            <div class="meta">
+              <span class="book">テーマ · Mostly Harmless</span>
+              <h4>Mostly Harmless</h4>
+              <p>グラファイト、アンバー、静寂。</p>
+              <div class="swatches"><span class="swatch" style="background:#1F1C17"></span><span class="swatch" style="background:#A45C1A"></span><span class="swatch" style="background:#D9D2C3"></span><span class="swatch" style="background:#6E685E"></span></div>
+            </div>
+          </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="privacy-card reveal">
+      <span class="eyebrow">プライバシー</span>
+      <h2 style="margin: 10px auto 0;">私たちが収集するもの:</h2>
+      <div style="font-family: 'New York', Georgia, serif; font-size: clamp(60px, 10vw, 120px); font-weight: 700; letter-spacing: -0.04em; margin: 10px 0 4px; color: var(--accent);">何も。</div>
+      <p class="section-lede" style="margin-top: 10px;">テレメトリーなし。アナリティクスSDKなし。アカウントなし。いつでもJSONまたはOPMLですべてエクスポートできます。</p>
+      <div class="privacy-stats">
+        <div class="privacy-stat"><div class="num">0</div><div class="lbl">トラッカー</div></div>
+        <div class="privacy-stat"><div class="num">0</div><div class="lbl">必要なアカウント</div></div>
+        <div class="privacy-stat"><div class="num">100%</div><div class="lbl">端末上のデータ</div></div>
+        <div class="privacy-stat"><div class="num">10</div><div class="lbl">言語</div></div>
+      </div>
+      <p style="margin-top: 32px; font-size: 14px;"><a href="../privacy.html" style="color: var(--accent); border-bottom: 1px solid currentColor;">プライバシーポリシー全文を読む →</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="download" class="download">
+  <div class="container">
+    <h2 class="reveal">Don't panic. ただ読もう。</h2>
+    <p class="sub reveal">FeediはApp Storeに向けて準備中です。それまではGitHubでフォローしてください。</p>
+    <a href="https://github.com/fagnercandido" class="appstore-badge reveal"><span class="icon">★</span>GitHubでスター</a>
+    <p class="sub reveal" style="font-size: 14px; margin-top: 28px; opacity: 0.7;">レビュアー・ベータテスターの方は、issuesタブからご連絡ください。</p>
+  </div>
+</section>
+
+<footer>
+  <div class="links">
+    <a href="../privacy.html">プライバシー</a>
+    <a href="https://github.com/fagnercandido">GitHub</a>
+    <a href="https://www.linkedin.com/in/fagner-souza-candido/">LinkedIn</a>
+  </div>
+  <div>Built by Fagner Candido · All rights reserved.</div>
+  <div class="tag">SO LONG, AND THANKS FOR ALL THE FISH</div>
+</footer>
+
+<script>
+  const io = new IntersectionObserver(entries => {
+    for (const e of entries) {
+      if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+    }
+  }, { threshold: 0.12, rootMargin: '0px 0px -50px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>
